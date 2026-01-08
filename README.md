@@ -39,14 +39,20 @@ ProactiveVideoQA contains 4 tasks:
 ```
 ProactiveVideoQA/  
 ├── data/       # ProactiveVideoQA test data (Download from [🤗Huggingface](https://huggingface.co/datasets/wangyueqian/ProactiveVideoQA))
+├── offline_model_inference/       # code for benchmarking offline models (GPT 4.1, Gemini, InternVL2.5, and LLaVA-OneVision) on ProactiveVideoQA
 ├── pauc/       # PAUC scoring scripts  
 ```
+
 
 ## Dataset
 Download the annotations and videos from [🤗Huggingface](https://huggingface.co/datasets/wangyueqian/ProactiveVideoQA), and rename the folder to `./data`.
 
+# Code for offline models inference
+See `offline_model_inference/README.md`.
+
 # Evaluation code
 See `pauc/README.md`.
+
 
 # Contact
 If you find ProactiveVideoQA useful in your research, please cite our paper:
